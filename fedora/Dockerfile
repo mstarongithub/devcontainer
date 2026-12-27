@@ -1,7 +1,7 @@
 FROM quay.io/fedora/fedora-toolbox:45
 # sd not available in either fedora nor copr
-ARG basePackages="git fish zellij bat ripgrep fd-find neovim starship thefuck eza fzf wl-clipboard zoxide just"
-ARG coprs="atim/starship sramanujam/atuin varlad/zellij alternateved/eza"
+ARG basePackages="git fish bat ripgrep fd-find neovim starship thefuck eza fzf wl-clipboard zoxide just"
+ARG coprs="atim/starship"
 ARG extra
 
 # Update packages and install base ones
