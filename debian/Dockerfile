@@ -1,4 +1,4 @@
-FROM quay.io/toolbx-images/debian-toolbox:testing
+FROM quay.io/toolbx-images/debian-toolbox:13
 
 ARG basePackages="neovim git fish bat ripgrep fd-find starship eza fzf sd wl-clipboard tealdeer zoxide just"
 ARG extra
